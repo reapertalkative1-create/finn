@@ -1,0 +1,41 @@
+CREATE-CV FINNIE HR — BẢN XUẤT ẢNH
+
+CÁCH DÙNG TRÊN WINDOWS
+1. Giải nén toàn bộ thư mục từ file ZIP. Không chạy trong cửa sổ xem file ZIP.
+2. Mở thư mục CREATE-CV-FINNIE, bấm đúp MO_TOOL.cmd hoặc index.html.
+3. Nhập thông tin ứng viên ở 5 bước bên trái, có thể chọn ảnh hoặc dán ảnh Ctrl+V.
+4. Chọn PNG (mặc định, chữ sắc nét) hoặc JPG (file nhẹ hơn).
+5. Chọn độ phân giải 1024 px hoặc 2048 px HD. Ảnh tự tăng chiều cao nếu CV dài.
+6. Bấm Xuất ảnh. File nằm trong thư mục Downloads (Tải xuống) theo cài đặt trình duyệt.
+   Tên file: VỊ TRÍ - HỌ TÊN - TÊN HR.png hoặc .jpg.
+
+LƯU Ý
+- Tích Ẩn SĐT / Email / CCCD theo mặc định. Bỏ tích nếu muốn hiển thị các dữ liệu đó.
+- Nếu nhập thông tin HR, footer và tên file dùng đúng tên HR đã nhập. Nếu bỏ trống, dùng FINNIE.
+- Họ tên, vị trí và địa chỉ là bắt buộc. Số điện thoại có thể bỏ trống.
+- Không cần cài Python, Node, máy chủ, API hoặc tài khoản. Dùng Chrome/Edge bản hiện hành.
+- Toàn bộ xử lý và xuất ảnh trên máy. Bản nháp chỉ lưu trên trình duyệt khi bấm Lưu bản nháp.
+- Không chỉnh sửa hoặc đổi vị trí riêng lẻ các thư mục assets, css, js.
+- Không còn chức năng xuất PDF.
+- Mẫu 3D dùng chi tiết trang trí từ ảnh tham khảo; thông tin và ảnh ứng viên được vẽ tự động. Không chứa ảnh chân dung hay thông tin ứng viên mẫu. Bố cục thay đổi theo độ dài nội dung.
+- Nếu CV rất dài, hãy xuất ảnh 1024 px để giảm RAM. Hệ thống có giới hạn kích thước ảnh nhằm tránh treo trình duyệt.
+- Dữ liệu danh mục địa chỉ giữ nguyên của bản gốc. Có thể nhập địa chỉ tự do nếu không có địa danh mới.
+
+
+Gợi ý mới:
+- Trong mục Độ phân giải, bạn có thể chọn 4096 px (4K).
+
+
+BẢN SỬA HIỂN THỊ 3D (07/12/2026)
+- Đã xử lý các tiêu đề bị chồng chữ, vùng ảnh trang trí và khoảng trống khi chưa nhập.
+- CV xem trước luôn có các khung chính; trường trống hiển thị dấu —.
+- Nếu CV dài hoặc bộ nhớ không đủ, hãy chọn 4K hoặc HD.
+- Giải nén toàn bộ vào thư mục mới và mở MO_TOOL.cmd.
+
+
+BẢN REVIEW 3D — REVISION 3
+- Đã đối chiếu mẫu 1122 × 1402 và tinh chỉnh linh vật dưới ảnh, vương miện, khung thông tin, học vấn, kinh nghiệm.
+- Tháng/năm được chuẩn hóa thành MM/YYYY.
+- Kiểm thử Chromium: CV trống, hai công ty, bốn công ty có nội dung dài, PNG, JPG HD, màn hình 390 px.
+- Kiểm thử bằng mã nguồn nạp nội tuyến; chưa chạy trực tiếp trên Windows.
+- Phần mềm hiện đặt tối đa 4K để xuất ảnh ổn định hơn.

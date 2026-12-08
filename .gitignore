@@ -1,0 +1,7 @@
+tools/
+shots/
+node_modules/
+.env
+.env.*
+*.7z
+*.zip
